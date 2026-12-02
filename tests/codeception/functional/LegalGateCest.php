@@ -99,6 +99,19 @@ class LegalGateCest
         $I->see('Delete account');
     }
 
+    public function testPasswordConfirmationStaysReachable(FunctionalTester $I)
+    {
+        $I->wantTo('ensure that the password confirmation before the account deletion is not intercepted');
+
+        $I->amUser1();
+        $this->publishTerms();
+
+        $I->amOnRoute('/user/sudo/confirm', ['returnUrl' => '/user/security/delete']);
+
+        $I->dontSee('I have read and agree to the Terms and Conditions');
+        $I->see('Confirm your password');
+    }
+
     public function testLogoutStaysReachable(FunctionalTester $I)
     {
         $I->wantTo('ensure that logout works while a legal check is open');

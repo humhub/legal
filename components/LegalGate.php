@@ -82,8 +82,9 @@ class LegalGate extends UserGate
 
     /**
      * Users must be able to read the legal pages while confirming ('legal'), log
-     * in/out, delete their account and download files. 'mail' keeps the messenger
-     * usable during an open check (previous behavior). 'twofa/check' is transitional:
+     * in/out, delete their account (after confirming their password: 'user/sudo')
+     * and download files. 'mail' keeps the messenger usable during an open check
+     * (previous behavior). 'twofa/check' is transitional:
      * it protects the check page of twofa versions that still intercept via
      * EVENT_BEFORE_ACTION and can be removed once twofa >= 1.4 (gate based) is common.
      *
@@ -95,6 +96,7 @@ class LegalGate extends UserGate
             'legal',
             'user/auth',
             'user/security/delete',
+            'user/sudo',
             'mail/mail',
             'file/file/download',
             // transitional, see method docblock:

@@ -3,7 +3,7 @@
 return [
     '(Disabled - please add content in default language!)' => '(Отключено - добавляйте контент на языке по умолчанию!)',
     '<strong>Legal</strong> module - administration' => '<strong>Юридический</strong> модуль - администрирование',
-    'Accept' => 'Принимать',
+    'Accept' => 'Принять',
     'Accept button label' => 'Метка кнопки "Принять"',
     'Adds an overlay which informs the users about the use of cookies. You can add a different text for every available language.' => 'Добавляет оверлей, информирующий пользователей об использовании файлов cookie. Вы можете добавить свой текст для каждого доступного языка.',
     'Are you really sure? Please save changes before proceed!' => 'Вы действительно уверены? Пожалуйста, сохраните изменения, прежде чем продолжить!',

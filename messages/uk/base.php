@@ -3,7 +3,7 @@
 return [
     '(Disabled - please add content in default language!)' => '(Вимкнено - додайте вміст мовою за замовчуванням!)',
     '<strong>Legal</strong> module - administration' => '<strong>Юридичний</strong> модуль - адміністрування',
-    'Accept' => 'Прийміть',
+    'Accept' => 'Прийняти',
     'Accept button label' => 'Прийняти ярлик кнопки',
     'Adds an overlay which informs the users about the use of cookies. You can add a different text for every available language.' => 'Додає накладку, яка інформує користувачів про використання файлів cookie. Ви можете додати різний текст для кожної доступної мови.',
     'Are you really sure? Please save changes before proceed!' => 'Ви справді впевнені? Збережіть зміни, перш ніж продовжувати!',

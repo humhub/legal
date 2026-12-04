@@ -3,7 +3,7 @@
 return [
     '(Disabled - please add content in default language!)' => '(Dezactivat - adăugați conținut în limba implicită!)',
     '<strong>Legal</strong> module - administration' => '<strong>Modul juridic</strong> - administrare',
-    'Accept' => 'Accept',
+    'Accept' => 'Acceptă',
     'Accept button label' => 'Acceptați eticheta butonului',
     'Adds an overlay which informs the users about the use of cookies. You can add a different text for every available language.' => 'Adaugă o suprapunere care informează utilizatorii despre utilizarea cookie-urilor. Puteți adăuga un text diferit pentru fiecare limbă disponibilă.',
     'Are you really sure? Please save changes before proceed!' => 'Ești sigur? Vă rugăm să salvați modificările înainte de a continua!',

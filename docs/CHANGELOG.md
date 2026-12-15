@@ -4,6 +4,8 @@ Changelog
 1.8.2 (Unreleased)
 -------------------------
 - Fix #109: Fix position of the checkboxes on the registration form
+- Fix: Expired user data export packages were never deleted
+- Enh: The manual lists only the modules that actually add data to the user data export
 
 1.8.1 (October 13, 2026)
 ------------------------
